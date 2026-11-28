@@ -1,0 +1,46 @@
+:root {
+  /* Paleta inspirada em gastronomia, madeira, ervas e hospitalidade de Holambra */
+  --color-cream: #faf7f2;
+  --color-sand: #f1eae0;
+  --color-surface: #ffffff;
+  --color-surface-warm: #f7f2ea;
+
+  --color-ink: #1e1916;
+  --color-ink-muted: #5a5048;
+  --color-ink-soft: #7b6f66;
+
+  --color-forest: #244235;
+  --color-forest-dark: #192f25;
+  --color-terracotta: #9f3e24;
+  --color-terracotta-dark: #7f2f19;
+  --color-gold: #c68b34;
+  --color-gold-soft: rgba(198, 139, 52, 0.16);
+  --color-whatsapp: #1f7a4c;
+  --color-whatsapp-dark: #165c39;
+
+  --border-subtle: rgba(30, 25, 22, 0.1);
+  --border-strong: rgba(30, 25, 22, 0.2);
+
+  /* Tipografia */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* Raios, sombras e transições */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 4px 16px rgba(30, 25, 22, 0.06);
+  --shadow-md: 0 12px 32px rgba(30, 25, 22, 0.09);
+  --shadow-lg: 0 24px 56px rgba(20, 16, 13, 0.16);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 320ms var(--ease-out);
+
+  /* Espaçamento e largura */
+  --container-max: 1200px;
+  --section-pad: clamp(4rem, 7vw, 6.5rem);
+}
